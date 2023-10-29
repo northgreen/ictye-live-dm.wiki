@@ -1,4 +1,6 @@
-# 上手开发一个插件
+# 上手开发一个后端插件
+
+___注意:初期的api可能随时更改，我会听取所有的合理的意见来保证我的软件功能完善___
 
 首先插件加载器会检查你是否定义了Plugin_Main类，这个是插件接入这个系统的入口，使用`from depends import plugin_main`来导入它，并且使用`class Plugin_Main(plugin_main.Plugin_Main):`定义入口
 
@@ -24,3 +26,13 @@
 ### cgi
 
 允许你通过这个向前端提供自定义界面或者资源。
+
+首先你需要将`self.sprit_cgi_support`设置为True，然后设置`plugin_interface.sprit_cgi_path`为插件路径（uri）或者说是个应用名字？定义`sprit_cgi(self, request)`,然后访问`/cgi/{name}`，并且在就能运行它了
+
+这个函数唯一一个参数（self除外）——request其实就是一个`aiohttp.web.Request`对象，对于返回值来说你需要返回一个`web.Response`或者合理的aiohttp的处理函数的应有的返回其实就可以的
+
+### 插件js
+
+说起来比较奇怪，这个功能其实就是把前端的一个插件功能写在后端，我觉得这个。。。。。。。。。没什么必要吧，所以我还是不讲了。。。。。。
+
+然后。。。。。。。。。然后没了。。。。。
