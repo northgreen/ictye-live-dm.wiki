@@ -12,8 +12,8 @@
 
 ## 目录
 
-1. [上手开发一个插件](./plugin-ex)
-2. [api手册](./api)
-3. [消息对象](./message-object)
+1. [上手开发一个插件](./cn/plugin-ex)
+2. [api手册](./cn/api)
+3. [消息对象](./cn/message-object)
 
 使用愉快~
