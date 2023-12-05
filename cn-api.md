@@ -28,6 +28,10 @@ js插件，需要遵循amd标标准
 
 插件cgi支持，将它设置为`True`的时候，将会把`self.sprit_cgi()`注册为前端cgi
 
+### `self.sprit_cgi_lists: {}`
+
+cgi列表，訪問`/{plugin_name}/{鍵名}`就可以訪問其中的cgi函數，所有cgi函數都是aiohttp程序調用，也就需要返回`web.Response`之類的
+
 ### `self.plugin_name`
 
 插件名称，它很重要，这将会决定配置文件的位置，没有它将无法写入配置
@@ -54,7 +58,7 @@ return:如果是”message“则表示这是个消息提供插件，如果是”
 
 ### `async def sprit_cgi(self, request):`
 
-脚本cgi接口
+脚本cgi接口(目前不使用它，但是要使用cgi你必須實現它，會在下個版本移除此特性)
 :param request:请求对象
 :return 响应，用aiohttp的就行（已经封装为self.web）
 
